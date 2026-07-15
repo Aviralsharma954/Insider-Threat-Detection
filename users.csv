@@ -1,0 +1,26 @@
+user_id,name,role,home_branch,hire_date
+USR_001,Allison Hill,DBA,HQ,2018-05-14
+USR_002,Noah Rhodes,DBA,HQ,2024-04-15
+USR_003,Angie Henderson,DBA,HQ,2025-04-04
+USR_004,Daniel Wagner,teller,Branch_East,2022-10-16
+USR_005,Cristian Santos,teller,Branch_South,2023-12-22
+USR_006,Connie Lawrence,teller,Branch_North,2017-12-13
+USR_007,Abigail Shaffer,teller,Branch_North,2018-12-01
+USR_008,Gina Moore,teller,Branch_West,2025-03-07
+USR_009,Gabrielle Davis,teller,Branch_North,2024-06-27
+USR_010,Ryan Munoz,teller,Branch_South,2022-12-06
+USR_011,Monica Herrera,teller,Branch_North,2019-03-31
+USR_012,Jamie Arnold,teller,Branch_South,2017-07-05
+USR_013,Lisa Hensley,teller,Branch_West,2023-01-25
+USR_014,Michele Williams,teller,Branch_West,2018-12-06
+USR_015,Dylan Miller,teller,Branch_East,2025-06-19
+USR_016,Brian Ramirez,branch_manager,Branch_South,2017-09-16
+USR_017,Holly Wood,branch_manager,Branch_West,2021-09-21
+USR_018,Derek Zuniga,branch_manager,Branch_East,2023-10-18
+USR_019,Lisa Jackson,branch_manager,Branch_South,2016-12-22
+USR_020,Carla Gray,branch_manager,Branch_East,2024-05-23
+USR_021,Margaret Hawkins DDS,branch_manager,Branch_North,2021-04-11
+USR_022,Patty Perez,admin,HQ,2024-06-14
+USR_023,Ethan Adams,admin,HQ,2021-07-06
+USR_024,Tommy Walter,admin,HQ,2021-09-06
+USR_025,Matthew Foster,admin,HQ,2018-10-08
